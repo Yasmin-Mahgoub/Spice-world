@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.add("js");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Spice World</title>
+  <meta name="description" content="Photos from the farms, factory and products of Spice World.">
+  <meta name="theme-color" content="#1f5a2e">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <a class="visually-hidden-focusable skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="Spice World home">
+        <img src="assets/logo-icon.png" alt="" class="brand-logo">
+        <span class="brand-text"><strong>SPICE</strong> WORLD</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="quality.html">Quality</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html" aria-current="page">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+          <li class="nav-item mt-2 mt-lg-0 ms-lg-2"><a class="btn btn-gold w-100" href="contact.html">Get in touch</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero" style="background-image:linear-gradient(100deg,rgba(15,50,25,.9),rgba(25,80,40,.6)),url('assets/header.jpg'),linear-gradient(135deg,#1f5a2e,#2f7a43)">
+      <div class="container position-relative">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Gallery</li>
+          </ol>
+        </nav>
+        <h1 class="fw-bold">Gallery</h1>
+        <p class="lead mb-0">A look at our farms, factory and products.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="text-center mx-auto section-head" data-reveal="fade-up">
+          <span class="eyebrow">Gallery</span>
+          <h2 class="section-title">From desert to harvest</h2>
+          <p>Add your photos in assets/gallery/ named gallery-01.jpg to gallery-12.jpg.</p>
+        </div>
+        <div class="filter-bar" data-target="#galleryGrid" role="group" aria-label="Filter photos"><button class="btn-filter active" data-filter="all">All</button><button class="btn-filter" data-filter="farms">Farms</button><button class="btn-filter" data-filter="factory">Factory</button><button class="btn-filter" data-filter="products">Products</button></div>
+        <div class="row g-2 g-md-3" id="galleryGrid">
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="farms" data-reveal="zoom-in" data-delay="0">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-01.jpg" data-caption="Harvest in the field" style="background-image:url('assets/gallery1.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Harvest in the field">
+              <span class="gallery-cap">Harvest in the field</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="factory" data-reveal="zoom-in" data-delay="80">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-02.jpg" data-caption="Cleaning line" style="background-image:url('assets/gallery2.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Cleaning line">
+              <span class="gallery-cap">Cleaning line</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="products" data-reveal="zoom-in" data-delay="160">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-03.jpg" data-caption="Dried marjoram" style="background-image:url('assets/gallery3.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Dried marjoram">
+              <span class="gallery-cap">Dried marjoram</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="farms" data-reveal="zoom-in" data-delay="240">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-04.jpg" data-caption="Drying yard" style="background-image:url('assets/gallery4.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Drying yard">
+              <span class="gallery-cap">Drying yard</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="factory" data-reveal="zoom-in" data-delay="0">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-05.jpg" data-caption="Optical sorting" style="background-image:url('assets/gallery4.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Optical sorting">
+              <span class="gallery-cap">Optical sorting</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="products" data-reveal="zoom-in" data-delay="80">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-06.jpg" data-caption="Hibiscus flowers" style="background-image:url('assets/gallery5.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Hibiscus flowers">
+              <span class="gallery-cap">Hibiscus flowers</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="farms" data-reveal="zoom-in" data-delay="160">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-07.jpg" data-caption="Young plants" style="background-image:url('assets/gallery6.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Young plants">
+              <span class="gallery-cap">Young plants</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="factory" data-reveal="zoom-in" data-delay="240">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-08.jpg" data-caption="Packing hall" style="background-image:url('assets/serv1.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Packing hall">
+              <span class="gallery-cap">Packing hall</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="products" data-reveal="zoom-in" data-delay="0">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-09.jpg" data-caption="Whole spices" style="background-image:url('assets/serv2.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Whole spices">
+              <span class="gallery-cap">Whole spices</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="farms" data-reveal="zoom-in" data-delay="80">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-10.jpg" data-caption="Irrigation" style="background-image:url('assets/serv3.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Irrigation">
+              <span class="gallery-cap">Irrigation</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="factory" data-reveal="zoom-in" data-delay="160">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-11.jpg" data-caption="Quality lab" style="background-image:url('assets/serv4.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Quality lab">
+              <span class="gallery-cap">Quality lab</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3 filter-item" data-cat="products" data-reveal="zoom-in" data-delay="240">
+            <button type="button" class="gallery-thumb" data-lightbox data-img="assets/gallery/gallery-12.jpg" data-caption="Ready for export" style="background-image:url('assets/serv4.jpg'),linear-gradient(135deg,#e7eedf,#f3e7cd)" aria-label="Open photo: Ready for export">
+              <span class="gallery-cap">Ready for export</span><i class="bi bi-zoom-in"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-8 text-center text-lg-start">
+            <h2 class="h3 fw-bold mb-1">Ready to work with Spice World?</h2>
+            <p class="mb-0">Tell us what you need and we will send you samples and a quotation.</p>
+          </div>
+          <div class="col-lg-4 text-center text-lg-end">
+            <a href="contact.html" class="btn btn-gold btn-lg">Request a quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <img src="assets/logo.png" alt="Spice World" class="footer-logo mb-3">
+          <p class="small mb-0">Medical &amp; aromatic plant exports from Egypt to the world.</p>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <h4 class="h6">Quick links</h4>
+          <ul class="list-unstyled small">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="h6">Legal</h4>
+          <ul class="list-unstyled small">
+            <li><a href="terms.html">Terms of use</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="cookies.html">Cookie policy</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-lg-3">
+          <h4 class="h6">Follow us</h4>
+          <div class="d-flex gap-2">
+            <a href="#" class="social" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small mb-0">&copy; <span id="year">2026</span> Spice World. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <div class="modal fade" id="lightbox" tabindex="-1" aria-label="Photo viewer" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark border-0">
+        <div class="modal-body p-2 position-relative">
+          <button type="button" class="btn-close btn-close-white lightbox-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          <div class="lightbox-img ratio ratio-16x9"></div>
+          <div class="d-flex justify-content-between align-items-center text-white mt-2 px-1">
+            <button type="button" class="btn btn-sm btn-outline-light" id="lbPrev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+            <span class="lightbox-caption small"></span>
+            <button type="button" class="btn btn-sm btn-outline-light" id="lbNext" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

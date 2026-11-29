@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.add("js");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Spice World</title>
+  <meta name="description" content="Contact Spice World for samples, quotations and export enquiries.">
+  <meta name="theme-color" content="#1f5a2e">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <a class="visually-hidden-focusable skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="Spice World home">
+        <img src="assets/logo-icon.png" alt="" class="brand-logo">
+        <span class="brand-text"><strong>SPICE</strong> WORLD</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="quality.html">Quality</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+          <li class="nav-item mt-2 mt-lg-0 ms-lg-2"><a class="btn btn-gold w-100" href="contact.html">Get in touch</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="page-hero" style="background-image:linear-gradient(100deg,rgba(15,50,25,.9),rgba(25,80,40,.6)),url('assets/header.jpg'),linear-gradient(135deg,#1f5a2e,#2f7a43)">
+      <div class="container position-relative">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Contact</li>
+          </ol>
+        </nav>
+        <h1 class="fw-bold">Contact</h1>
+        <p class="lead mb-0">We usually reply within one working day.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-5" data-reveal="fade-left">
+            <span class="eyebrow">Contact</span>
+            <h2 class="section-title">Let's talk</h2>
+            <p>Tell us what you need and we will send you samples and a quotation.</p>
+            <ul class="list-unstyled contact-list mt-4">
+              <li><i class="bi bi-geo-alt-fill"></i><div><strong>Head office</strong><br>Your address here, Egypt</div></li>
+              <li><i class="bi bi-envelope-fill"></i><div><strong>Email</strong><br><a href="mailto:info@yourdomain.com">info@yourdomain.com</a></div></li>
+              <li><i class="bi bi-telephone-fill"></i><div><strong>Phone / WhatsApp</strong><br><a href="tel:+200000000000">+20 000 000 0000</a></div></li>
+              <li><i class="bi bi-clock-fill"></i><div><strong>Working hours</strong><br>Sunday – Thursday, 9:00 – 17:00</div></li>
+            </ul>
+          </div>
+          <div class="col-lg-7" data-reveal="fade-right">
+            <form class="needs-validation contact-form" id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6"><label for="name" class="form-label">Full name</label><input type="text" class="form-control" id="name" required><div class="invalid-feedback">Please enter your name.</div></div>
+                <div class="col-12 col-md-6"><label for="email" class="form-label">Email</label><input type="email" class="form-control" id="email" required><div class="invalid-feedback">Please enter a valid email.</div></div>
+                <div class="col-12 col-md-6"><label for="company" class="form-label">Company (optional)</label><input type="text" class="form-control" id="company"></div>
+                <div class="col-12 col-md-6"><label for="phone" class="form-label">Phone (optional)</label><input type="tel" class="form-control" id="phone"></div>
+                <div class="col-12">
+                  <label for="subject" class="form-label">Product of interest</label>
+                  <select class="form-select" id="subject" required>
+                    <option value="" selected disabled>Choose...</option>
+                    <option>Herbs</option><option>Dehydrated</option><option>Seeds</option><option>Flowers</option>
+                    <option>Mixes</option><option>Spices</option><option>Oleoresins</option><option>Other</option>
+                  </select>
+                  <div class="invalid-feedback">Please choose an option.</div>
+                </div>
+                <div class="col-12"><label for="message" class="form-label">Message</label><textarea class="form-control" id="message" rows="5" required></textarea><div class="invalid-feedback">Please write a message.</div></div>
+                <div class="col-12"><button class="btn btn-green btn-lg w-100" type="submit">Send message</button></div>
+                <div class="col-12"><div class="alert alert-success d-none mb-0" id="formSuccess" role="alert">Thank you! Your message is ready to be sent (connect this form to your backend or a service like Formspree).</div></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-block" data-reveal="fade-up" aria-label="Map">
+      <!-- Replace this block with your Google Maps embed:
+           <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="100%" style="border:0" loading="lazy" allowfullscreen></iframe> -->
+      <div class="map-placeholder"><i class="bi bi-geo-alt"></i><span>Google Map goes here</span></div>
+    </section>
+
+    <section class="section bg-soft">
+      <div class="container">
+        <div class="text-center mx-auto section-head" data-reveal="fade-up">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title">Frequently asked questions</h2>
+        </div>
+        <div class="accordion mx-auto faq" id="faqList" style="max-width:780px" data-reveal="fade-up">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq0" aria-expanded="true" aria-controls="faq0">What is your minimum order quantity?</button></h3>
+            <div id="faq0" class="accordion-collapse collapse show" data-bs-parent="#faqList"><div class="accordion-body">Minimum quantities depend on the product and packaging. Send us your request and we will confirm the details.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">Can I get samples before ordering?</button></h3>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">Yes. Tell us which products you are interested in and we will arrange samples.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Do you offer private-label or custom packaging?</button></h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">Yes. We can pack in bulk or in retail-ready formats, labelled to your specification.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Which countries do you ship to?</button></h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">We export worldwide. Share your destination and we will advise on documents and logistics.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <img src="assets/logo.png" alt="Spice World" class="footer-logo mb-3">
+          <p class="small mb-0">Medical &amp; aromatic plant exports from Egypt to the world.</p>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <h4 class="h6">Quick links</h4>
+          <ul class="list-unstyled small">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h4 class="h6">Legal</h4>
+          <ul class="list-unstyled small">
+            <li><a href="terms.html">Terms of use</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="cookies.html">Cookie policy</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-lg-3">
+          <h4 class="h6">Follow us</h4>
+          <div class="d-flex gap-2">
+            <a href="#" class="social" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small mb-0">&copy; <span id="year">2026</span> Spice World. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

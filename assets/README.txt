@@ -1,0 +1,70 @@
+SPICE WORLD - IMAGE GUIDE
+=========================
+
+Every picture below is OPTIONAL. If a file is missing, the page shows a soft green/cream
+colour instead, so the site never looks broken. Just drop a file in with the exact name.
+
+Tips: landscape photos, JPG, compressed (headers 1920x600 ~200KB, others ~100-300KB).
+Use lowercase names with no spaces. Folders are created automatically if you make them.
+
+Home page hero slider:
+  assets/hero-1.jpg  assets/hero-2.jpg  assets/hero-3.jpg
+
+Page-by-page:
+  assets/about/about-1.jpg   (about.html)
+  assets/gallery/gallery-01.jpg   (gallery.html)
+  assets/gallery/gallery-02.jpg   (gallery.html)
+  assets/gallery/gallery-03.jpg   (gallery.html)
+  assets/gallery/gallery-04.jpg   (gallery.html)
+  assets/gallery/gallery-05.jpg   (gallery.html)
+  assets/gallery/gallery-06.jpg   (gallery.html)
+  assets/gallery/gallery-07.jpg   (gallery.html)
+  assets/gallery/gallery-08.jpg   (gallery.html)
+  assets/gallery/gallery-09.jpg   (gallery.html)
+  assets/gallery/gallery-10.jpg   (gallery.html)
+  assets/gallery/gallery-11.jpg   (gallery.html)
+  assets/gallery/gallery-12.jpg   (gallery.html)
+  assets/headers/about.jpg   (about.html)
+  assets/headers/contact.jpg   (contact.html)
+  assets/headers/gallery.jpg   (gallery.html)
+  assets/headers/legal.jpg   (cookies.html, privacy.html, terms.html)
+  assets/headers/news.jpg   (news-details.html, news.html)
+  assets/headers/products.jpg   (products.html)
+  assets/headers/quality.jpg   (quality.html)
+  assets/headers/services.jpg   (services.html)
+  assets/news/news-1.jpg   (news-details.html, news.html)
+  assets/news/news-2.jpg   (news-details.html, news.html)
+  assets/news/news-3.jpg   (news-details.html, news.html)
+  assets/news/news-4.jpg   (news-details.html, news.html)
+  assets/news/news-5.jpg   (news.html)
+  assets/news/news-6.jpg   (news.html)
+  assets/products/anise.jpg   (products.html)
+  assets/products/basil.jpg   (products.html)
+  assets/products/black-pepper-oleoresin.jpg   (products.html)
+  assets/products/black-pepper.jpg   (products.html)
+  assets/products/calendula.jpg   (products.html)
+  assets/products/caraway.jpg   (products.html)
+  assets/products/chamomile.jpg   (products.html)
+  assets/products/chili-powder.jpg   (products.html)
+  assets/products/cilantro.jpg   (products.html)
+  assets/products/coriander.jpg   (products.html)
+  assets/products/cumin.jpg   (products.html)
+  assets/products/dehydrated-garlic.jpg   (products.html)
+  assets/products/dehydrated-onion.jpg   (products.html)
+  assets/products/dill.jpg   (products.html)
+  assets/products/fennel.jpg   (products.html)
+  assets/products/hibiscus.jpg   (products.html)
+  assets/products/italian-herb-mix.jpg   (products.html)
+  assets/products/marjoram.jpg   (products.html)
+  assets/products/paprika-oleoresin.jpg   (products.html)
+  assets/products/parsley.jpg   (products.html)
+  assets/products/peppermint.jpg   (products.html)
+  assets/products/tex-mex-mix.jpg   (products.html)
+  assets/products/thyme.jpg   (products.html)
+  assets/quality/sustainability.jpg   (quality.html)
+  assets/services/cleaning.jpg   (services.html)
+  assets/services/logistics.jpg   (services.html)
+  assets/services/packaging.jpg   (services.html)
+  assets/services/processing.jpg   (services.html)
+  assets/services/sorting.jpg   (services.html)
+  assets/services/treatment.jpg   (services.html)
